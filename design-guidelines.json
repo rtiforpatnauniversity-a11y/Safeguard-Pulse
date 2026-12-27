@@ -1,0 +1,147 @@
+{
+  "app_name": "SafeGuard Pulse",
+  "personality": "7 Dark-First Utility DARK",
+  "personality_one_liner": "Command-center incident response and emergency operations network with high-contrast tactical visibility and instant situational awareness.",
+  "color": {
+    "surface": "#0d1117",
+    "onSurface": "#f0f6fc",
+    "surfaceSecondary": "#161b22",
+    "onSurfaceSecondary": "#c9d1d9",
+    "surfaceTertiary": "#21262d",
+    "onSurfaceTertiary": "#8b949e",
+    "surfaceInverse": "#f0f6fc",
+    "onSurfaceInverse": "#0d1117",
+    "brand": "#ff5722",
+    "brandPrimary": "#ff5722",
+    "onBrandPrimary": "#ffffff",
+    "brandSecondary": "#e64a19",
+    "onBrandSecondary": "#ffffff",
+    "brandTertiary": "#2d1611",
+    "onBrandTertiary": "#ffab91",
+    "success": "#238636",
+    "onSuccess": "#ffffff",
+    "warning": "#d29922",
+    "onWarning": "#0d1117",
+    "error": "#f85149",
+    "onError": "#ffffff",
+    "info": "#388bfd",
+    "onInfo": "#ffffff",
+    "border": "#30363d",
+    "borderStrong": "#ff5722",
+    "divider": "#21262d",
+    "muted": "#8b949e",
+    "onBrand": "#ffffff"
+  },
+  "typography": {
+    "displayFontFamily": "System",
+    "textFontFamily": "System",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Handle spacing correctly with comfortable tactical layout and compact card margins.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 6,
+    "md": 12,
+    "lg": 20,
+    "pill": 999
+  },
+  "shadow_tier": 0,
+  "navigation": "bottom_tabs",
+  "icon_set": "Ionicons",
+  "glassmorphism": {
+    "enabled": false,
+    "do's": [
+      "Use high contrast dividers and tactical card surfaces for maximum glanceability under emergency operations"
+    ],
+    "dont's": [
+      "Avoid heavy blur or low contrast transparency on emergency critical metrics and map overlays"
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "expo-blur",
+      "android": "expo-blur",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "expo-blur",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "Feed",
+      "purpose": "Public community accident and emergency incident feed with real-time status updates.",
+      "states": {
+        "loading": "Centered emergency sync spinner",
+        "empty": "No active incidents reported in this sector.",
+        "error": "Failed to sync incident feed. Retry connection."
+      },
+      "layout": "Tabular tactical list with urgency badges, status pills, GPS coordinate tags, and quick-filter bar."
+    },
+    {
+      "name": "Report",
+      "purpose": "Emergency accident report submission with GPS auto-detection, camera/photo upload, and severity level selector.",
+      "states": {
+        "loading": "Acquiring high-accuracy GPS fix and uploading media attachments...",
+        "empty": "Tap 'Capture Incident' to record emergency coordinates and details.",
+        "error": "Submission failed. Verify network connectivity and GPS permissions."
+      },
+      "layout": "Single-column scrollable form with sticky emergency submit CTA at screen bottom."
+    },
+    {
+      "name": "Map",
+      "purpose": "Interactive free-tier map and nearby hospital/ambulance locator showing active accidents.",
+      "states": {
+        "loading": "Loading local mapping tiles and emergency stations...",
+        "empty": "No emergency facilities or incidents loaded.",
+        "error": "Map service unavailable. Using tabular radar fallback."
+      },
+      "layout": "Full-bleed map view with floating emergency facility cards and radius filters."
+    },
+    {
+      "name": "My Reports",
+      "purpose": "Private tracking of user-submitted emergency reports and resolution status.",
+      "states": {
+        "loading": "Fetching user incident history...",
+        "empty": "You have not submitted any emergency reports yet.",
+        "error": "Could not retrieve your reports."
+      },
+      "layout": "Chronological list of user submissions with dispatch status badges."
+    },
+    {
+      "name": "Operations",
+      "purpose": "Admin & Operator dashboard for managing emergency dispatches and hospital availability.",
+      "states": {
+        "loading": "Loading dispatch command center...",
+        "empty": "No active emergency dispatches pending.",
+        "error": "Failed to load command dashboard."
+      },
+      "layout": "Command center grid with quick status toggles and hospital bed occupancy monitors."
+    }
+  ],
+  "images": {},
+  "instructions_to_main_agent": [
+    "Build a production-grade React Native Expo app (web preview + native compatible) with FastAPI backend and MongoDB for emergency accident reporting and hospital dispatch.",
+    "Implement Email/Password and Google sign-in with secure token storage.",
+    "Provide robust location detection (GPS auto-detect for reporters with manual override) using free map/location approach.",
+    "Support camera/photo upload for accident reports using multipart uploadForm util.",
+    "Implement public/community reports feed, private user reports tracking, hospital & ambulance operational visibility, and admin/operator dashboard.",
+    "Ensure all loading, empty, and error states are handled gracefully across all screens with 44pt+ touch targets and safe area compliance."
+  ]
+}
